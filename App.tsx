@@ -32,7 +32,7 @@ const App: React.FC = () => {
     artworks: [
       {
         id: '14',
-        url: '/artwork/image14.jpeg',
+        url: '/artwork/IMG_3732.jpeg',
         title: 'Cycle route in Caerleon',
         medium: 'Soft pastel',
         year: '2026',
