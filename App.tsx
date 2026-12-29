@@ -31,8 +31,8 @@ const App: React.FC = () => {
     // - Update the 'url' to match your filename (e.g., '/artwork/yourname.jpg').
     artworks: [
       {
-        id: '13',
-        url: '/artwork/image13.jpg',
+        id: '14',
+        url: '/artwork/image14.jpeg',
         title: 'Cycle route in Caerleon',
         medium: 'Soft pastel',
         year: '2026',
