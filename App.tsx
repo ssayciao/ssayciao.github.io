@@ -31,6 +31,14 @@ const App: React.FC = () => {
     // - Update the 'url' to match your filename (e.g., '/artwork/yourname.jpg').
     artworks: [
       {
+        id: '1',
+        url: '/artwork/image7.jpg',
+        title: 'Vieux Port de La Rochelle',
+        medium: 'Soft pastel',
+        year: '2026',
+        description: 'In 2024, the artist embarked on a 35-day solo journey to France, drawing inspiration from the picturesque landscapes of La Rochelle, Nantes, and Paris. This experience culminated in a captivating series of pastel artworks that reflect this enchanting period. In this work, the soft pastel hues depict a harbor scene featuring fortified stone towers and sailboats silhouetted against a vibrant pink and orange sunset.'
+      },
+      {
         id: '7',
         url: '/artwork/image7.jpg',
         title: 'Vieux Port de La Rochelle',
